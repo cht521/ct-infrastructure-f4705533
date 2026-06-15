@@ -1,0 +1,13 @@
+# Make sure to copy the modifications to .dockerignore
+*.retry
+ansible/group_vars/**/*.local.*
+ansible/inventory/*.rc.sh
+ansible/callback_plugins/datadog_callback.yml
+.virtualenv/
+.DS_Store
+*.pyc
+.venv
+test/terraform/terraform.tfstate*
+test/terraform/.terraform
+ansible/inventory-list.json
+secrets/*
